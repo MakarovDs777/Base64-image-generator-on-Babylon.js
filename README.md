@@ -5,3 +5,5 @@
 <img width="817" height="768" alt="Сохраненное изображение 2026-12-3_5-22-37 462" src="https://github.com/user-attachments/assets/73aaff04-4d1e-420d-9c8c-bf55825b7b66" />
 
 [Base64 image generator on Babylon.js (Version 0 - One image) | Babylon.js Playground](https://playground.babylonjs.com/#XU1NNY)
+
+[Base64 image generator on Babylon.js (Version 1 - More images) | Babylon.js Playground](https://playground.babylonjs.com/#J5Y80Q)
