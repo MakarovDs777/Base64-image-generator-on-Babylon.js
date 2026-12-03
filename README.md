@@ -1,6 +1,6 @@
 # Base64-image-generator-on-Babylon.js
 
-Удивительно ничего нашел в [](https://doc.babylonjs.com/playground/?q=base64%20image%20generator&type=code) поэтому создал! 
+Удивительно ничего нашел в [playground.search](https://doc.babylonjs.com/playground/?q=base64%20image%20generator&type=code) поэтому создал! 
 
 <img width="817" height="768" alt="Сохраненное изображение 2026-12-3_5-22-37 462" src="https://github.com/user-attachments/assets/73aaff04-4d1e-420d-9c8c-bf55825b7b66" />
 
