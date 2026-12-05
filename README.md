@@ -7,3 +7,5 @@
 [Base64 image generator on Babylon.js (Version 0 - One image) | Babylon.js Playground](https://playground.babylonjs.com/#XU1NNY)
 
 [Base64 image generator on Babylon.js (Version 1 - More images) | Babylon.js Playground](https://playground.babylonjs.com/#J5Y80Q)
+
+[Base64 image generator on Babylon.js (Version 2 - More images in one plane) | Babylon.js Playground](https://playground.babylonjs.com/#FDEWAB)
