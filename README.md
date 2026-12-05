@@ -9,3 +9,5 @@
 [Base64 image generator on Babylon.js (Version 1 - More images) | Babylon.js Playground](https://playground.babylonjs.com/#J5Y80Q)
 
 [Base64 image generator on Babylon.js (Version 2 - More images in one plane) | Babylon.js Playground](https://playground.babylonjs.com/#FDEWAB)
+
+[Base64 image generator on Babylon.js (Version 3 - One image 256 crosswise) | Babylon.js Playground](https://playground.babylonjs.com/#4S9J38)
